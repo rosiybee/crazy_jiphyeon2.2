@@ -1,0 +1,196 @@
+/*
+ * 마시멜로 아케이드 · 크레이지 집현동 - 한국어 안내 문구
+ * 모든 사용자 대상 문구는 이 파일에서 수정합니다.
+ */
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory();
+  else root.CJ_MSG = factory();
+})(typeof self !== 'undefined' ? self : this, function () {
+  return {
+    title: '마시멜로 아케이드',
+    gameSubtitle: '크레이지 집현동',
+    subtitle: '오늘도 한 판?',
+    nicknamePlaceholder: '닉네임을 입력해 주세요.',
+    enter: '입장하기',
+    emptySlot: '빈자리',
+    host: '방장',
+    notReady: '준비 중',
+    ready: '준비 완료',
+    mapSelect: '맵 선택',
+    mapSelectHint: '맵을 선택하면 준비 완료!',
+    mapVoteGuide: '가장 많은 표를 받은 맵으로 게임이 시작돼요. 같은 맵을 다시 누르면 취소돼요.',
+    lobbyPickHint: '맵을 선택하면 준비 완료돼요.',
+    mapChosen: '이번 맵은 {map}입니다!',
+    aiOpponents: 'AI 상대',
+    aiSoloHint: '혼자서도 플레이할 수 있어요.',
+    aiCount: '{n}명',
+    aiTeamFill: '팀전 빈자리 {n}명은 AI가 채워요.',
+    abort: '경기 종료',
+    abortConfirm: '경기를 종료하시겠어요?',
+    abortDone: '경기를 종료했습니다.',
+    returnLobby: '대기실로 돌아갑니다.',
+    cancel: '취소',
+    gimmickTitle: '{map} 특수 기믹',
+    random: '랜덤',
+    gameMode: '게임 모드',
+    team: '팀 선택',
+    autoTeam: '자동 배정',
+    start: '게임 시작',
+    countdown: ['3', '2', '1', 'START!'],
+    trapped: '물방울에 갇혔어요!',
+    rescued: '팀원을 구출했어요!',
+    escaped: '탈출 성공!',
+    eliminated: '탈락',
+    spectating: '관전 중',
+    gameOver: '경기 종료',
+    win: '승리!',
+    lose: '패배..',
+    draw: '무승부',
+    backToLobby: '{n}초 후 대기실로 돌아갑니다.',
+    full: '현재 정원이 가득 찼어요.',
+    dupNick: '이미 사용 중인 닉네임이에요.',
+    badNick: '한글, 영문, 숫자 2~10자로 입력해 주세요.',
+    disconnected: '서버 연결이 끊겼어요.',
+    reconnecting: '다시 연결하는 중이에요.',
+    reconnectFail: '대기실에 다시 입장해 주세요.',
+    inProgress: '게임이 진행 중이에요.',
+    spectateJoin: '이번 경기는 관전으로 참여해요.',
+    loading: '게임을 준비하고 있어요.',
+    connecting: '서버에 연결하는 중이에요.',
+    connectSlow: '서버 연결이 지연되고 있어요.',
+    retry: '다시 연결하기',
+    hostChanged: '방장이 변경되었어요.',
+    teamMismatch: '팀 인원을 확인해 주세요.',
+    kicked: '방장에 의해 퇴장되었어요.',
+    itemUnusable: '지금은 사용할 수 없어요.',
+    grabbed: '붙잡혔어요! 날아갑니다~',
+    roasted: '앗 뜨거! 노릇노릇 구워졌어요 (잠깐 느려져요)',
+    noTarget: '2칸 안에 쓸 수 있는 대상이 없어요.',
+    couponEmpty: '이 슬롯의 쿠폰이 없어요.',
+    couponCooldown: '쿠폰을 잠시 후에 다시 쓸 수 있어요.',
+    flatOn: '납작~! 3초 동안 빠르게 통과해요',
+    flatEnd: '따요옹!',
+    teamChat: '팀',
+    autoLow: '화면이 느려서 그래픽을 저사양으로 바꿨어요. (설정에서 변경 가능)',
+    allChat: '전체',
+    trappedShort: '물방울',
+    frozen: '꽁꽁 얼었어요!',
+    gimmicks: {
+      copier: '📠 복합기 오작동! 주변 물풍선이 터져요',
+      dispenser: '💧 정수기 폭발!',
+      fridge: '🧊 냉장고 고장! 냉기가 퍼져요',
+      soda: '🥤 탄산음료 폭발!',
+      mixer: '🌀 반죽기가 폭주해요!',
+      oven: '🔥 오븐 과열!',
+      snowball: '☃️ 거대 눈덩이가 굴러와요!'
+    },
+    settings: '설정',
+    bgm: '배경음악',
+    sfx: '효과음',
+    graphics: '그래픽 설정',
+    gfxNormal: '일반',
+    gfxLow: '저사양',
+    close: '닫기',
+    leave: '나가기',
+    kick: '강제 퇴장',
+    mute: '음소거',
+    players: '현재 접속 인원',
+    chatPlaceholder: 'Enter로 채팅',
+    reconnectingMember: '재접속 대기',
+    you: '나',
+    rank: '순위',
+    kills: '탈락시킨 횟수',
+    rescues: '구출 횟수',
+    alive: '생존',
+    survivors: '생존 인원',
+    balloonsLabel: '물풍선',
+    powerLabel: '물줄기',
+    speedLabel: '이동속도',
+    teamWin: '{team}팀 승리!',
+    controlsTitle: '조작 방법',
+    controls: [
+      ['방향키 / WASD', '이동 · 구조물 밀기'],
+      ['Space', '물풍선 설치'],
+      ['Shift', '감금 시 압정 사용'],
+      ['1~4', '쿠폰 (냅다 던지기 · 어부바 · 노릇노릇 · 납작해지기)'],
+      ['Enter', '채팅'],
+      ['Esc', '설정']
+    ],
+    pickup: '{name} 획득!',
+    rideBreak: '탈것 파괴!',
+    newMessage: '새 메시지 ↓',
+    send: '전송',
+    heldNeedle: '압정',
+    couponEmptySlot: '준비 중',
+    itemDexTitle: '아이템 · 쿠폰',
+    itemDexHint: '마우스를 올리면 설명이 보여요',
+    heldGlove: '권투장갑',
+    heldUmbrella: '우산',
+    rides: { chair: '사무용 의자', cart: '쇼핑카트', cup: '커피잔', sled: '눈썰매' },
+    gimmickSoon: '특수 기믹까지 {n}초',
+    gimmickOn: '특수 기믹 진행 중',
+
+    modes: {
+      solo: '개인전',
+      team22: '2:2 팀전',
+      team33: '3:3 팀전'
+    },
+    soloAi: '개인전 · AI 대전',
+    teamNames: { A: '레드', B: '블루' },
+
+    maps: {
+      office: {
+        name: '사무실',
+        desc: '책상과 서랍이 가득한 말랑 사무실',
+        start: '업무를 시작합니다!',
+        hurry: '퇴근 시간이 다가옵니다!',
+        draw: '무승부',
+        gimmick: '정수기 폭주!'
+      },
+      mart: {
+        name: '마트',
+        desc: '과일과 과자 진열대 사이 장보기 한 판',
+        start: '장보기를 시작합니다!',
+        hurry: '곧 폐점 시간이에요!',
+        draw: '무승부',
+        gimmick: '쇼핑카트 폭주!'
+      },
+      cafe: {
+        name: '카페·베이커리',
+        desc: '빵 냄새 가득한 달콤한 카페',
+        start: '오픈 준비 완료!',
+        hurry: '마감 시간이 다가옵니다!',
+        draw: '무승부',
+        gimmick: '커피머신 과열!'
+      },
+      xmas: {
+        name: '크리스마스',
+        desc: '선물 상자와 눈사람이 있는 겨울 마을',
+        start: '메리 크리스마스!',
+        hurry: '산타가 곧 출발해요!',
+        draw: '무승부',
+        gimmick: '거대 눈덩이 굴러온다!'
+      }
+    },
+
+    items: {
+      balloon: { name: '물풍선', desc: '동시 설치 수 +1 (최대 5)' },
+      water: { name: '생수통', desc: '물줄기 길이 +1 (최대 5)' },
+      coffee: { name: '아메리카노', desc: '이동속도 +0.5 (최대 5)' },
+      needle: { name: '압정', desc: '감금 중 Shift로 자력 탈출 (최대 2개)' },
+      umbrella: { name: '우산', desc: '물줄기 1회 자동 방어 (막으면 날아가요)' },
+      glove: { name: '권투장갑', desc: '물풍선 쪽으로 이동하면 자동으로 밀어냄 (경기 끝까지)' },
+      ride: { name: '탈것', desc: '현재 이동속도 2배 (최대 10) · 1회 방어' },
+      coupon_throw: { name: '냅다 던지기 쿠폰', desc: '1: 2칸 안의 가장 가까운 마시멜로를 바라보는 방향으로 던져 2초 기절 (어부바 중이면 머리 위 마시멜로를 던짐, 최대 3장)', key: '1', short: '냅다 던지기' },
+      coupon_piggy: { name: '어부바 쿠폰', desc: '2: 2칸 안의 가장 가까운 마시멜로 머리 위에 10초간 얹혀 다님 (물줄기는 아래 마시멜로만 맞음, 위에서 2를 누르면 내림, 최대 3장)', key: '2', short: '어부바' },
+      coupon_roast: { name: '노릇노릇 쿠폰', desc: '3: 2칸 안의 가장 가까운 마시멜로를 노릇노릇 구움 (5초간 느려짐, 맞을수록 진하게, 색은 끝까지 유지, 최대 3장)', key: '3', short: '노릇노릇' },
+      coupon_flat: { name: '납작해지기 쿠폰', desc: '4: 3초간 납작해져 물줄기를 무시하고 소품·물풍선·마시멜로를 통과 (갇혔을 때도 사용 가능, 최대 1장)', key: '4', short: '납작해지기' }
+    },
+
+    format: function (s, params) {
+      return String(s).replace(/\{(\w+)\}/g, function (_, k) {
+        return params && params[k] != null ? params[k] : '';
+      });
+    }
+  };
+});

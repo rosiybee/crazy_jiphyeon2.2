@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>마시멜로 아케이드 · 캐릭터 미리보기</title>
+<style>
+  body { margin: 0; padding: 24px; background: linear-gradient(160deg, #FFF4EC, #FFF9F0); font-family: 'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif; color: #5A4436; }
+  h1 { margin: 0 0 4px; font-size: 24px; }
+  h2 { margin: 22px 0 8px; font-size: 16px; }
+  p { margin: 0 0 14px; color: #A08A7A; font-size: 14px; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; }
+  .cell { background: rgba(255,255,255,.9); border-radius: 16px; text-align: center; padding: 6px 8px 8px; box-shadow: 0 3px 0 rgba(90,68,54,.08); font-size: 12px; font-weight: 800; color: #8A7262; }
+  canvas { width: 87px; height: 93px; display: block; margin: 0 auto; }
+  .item canvas { width: 60px; height: 63px; }
+</style>
+</head>
+<body>
+<h1>마시멜로 미리보기</h1>
+<p>게임·대기실·결과 화면에서 쓰는 것과 같은 그리기 코드(public/js/art.js)로 생성합니다. 모든 플레이어가 같은 마시멜로를 쓰고, 눈 모양만으로 감정을 표현합니다.</p>
+<h2>눈 표정</h2><div class="row" id="exprs"></div>
+<h2>걷기 프레임</h2><div class="row" id="frames"></div>
+<h2>굽기 단계 (3 노릇노릇에 맞을수록 진하게, 경기 끝까지 유지)</h2><div class="row" id="roast"></div>
+<h2>쿠폰 (숫자 1~4 위치 고정)</h2><div class="row" id="coupons"></div>
+<h2>기본 아이템 · 탈것</h2><div class="row" id="items"></div>
+<script src="/shared/constants.js"></script>
+<script src="/shared/maps.js"></script>
+<script src="/shared/messages.js"></script>
+<script src="js/art.js"></script>
+<script>
+  var A = window.CJ_ART, MSG = window.CJ_MSG, CONST = window.CJ_CONST;
+  var NAMES = { normal: '기본', blink: '깜빡임', joy: '신남 ∧∧', star: '기대 ★', surprised: '놀람', tense: '긴장·충돌 > <', angry: '화남', tired: '피곤', dizzy: '어지러움', faint: '기절' };
+  function cell(box, c, label, cls) { var d = document.createElement('div'); d.className = 'cell' + (cls ? ' ' + cls : ''); d.appendChild(c); d.appendChild(document.createTextNode(label)); document.getElementById(box).appendChild(d); }
+  A.MM_EXPRS.forEach(function (e) { cell('exprs', A.marshmallowCanvas(e, 'idle', 3), NAMES[e] || e); });
+  ['idle', 'w1', 'w2'].forEach(function (f) { cell('frames', A.marshmallowCanvas('normal', f, 3), f); });
+  [0, 1, 2, 3].forEach(function (lv) { cell('roast', A.marshmallowCanvas(lv ? 'angry' : 'normal', 'idle', 3, lv), lv ? lv + '단계' : '원래 색'); });
+  CONST.COUPON_SLOTS.forEach(function (t, i) { if (t) cell('coupons', A.itemCanvas(t), (i + 1) + ' ' + MSG.items[t].short, 'item'); });
+  ['balloon', 'water', 'coffee', 'needle', 'umbrella', 'glove'].forEach(function (t) { cell('items', A.itemCanvas(t), MSG.items[t].name, 'item'); });
+  Object.keys(CONST.RIDES).forEach(function (m) { var r = CONST.RIDES[m]; cell('items', A.itemCanvas('ride_' + r), MSG.rides[r], 'item'); });
+</script>
+</body>
+</html>
